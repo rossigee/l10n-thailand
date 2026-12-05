@@ -7,6 +7,7 @@ dependencies = [
     "odoo-addon-l10n_th_amount_to_text==19.0.*",
     "odoo-addon-l10n_th_base_sequence==19.0.*",
     "odoo-addon-l10n_th_base_utils==19.0.*",
+    "odoo-addon-l10n_th_partner==19.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",
